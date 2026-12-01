@@ -20,10 +20,10 @@ New Era University
 
 ## Certifications
 
-- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](CERTIFICATION_LINK_1)
-- [Oracle Cloud Data Management 2023 Certified Foundations Associate](CERTIFICATION_LINK_2)
-- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](CERTIFICATION_LINK_3)
-- [SQL and Relational Databases 101](CERTIFICATION_LINK_4)
+- [https://courses.cognitiveclass.ai/certificates/5d1ed747baf2430eb291cf527474c591](CERTIFICATION_LINK_1)
+- [https://catalog-education.oracle.com/ords/certview/sharebadge?id=53FBBB7156F94380F6D9AFD2B7F6D88615E58088F0697ADEBFF4867DF3B2B351](CERTIFICATION_LINK_2)
+- [https://catalog-education.oracle.com/ords/certview/sharebadge?id=A5E0E47789B939F5958C6F7E2F449F6436B1252A2B8B33218C8EC264957B9AA4](CERTIFICATION_LINK_3)
+- [https://catalog-education.oracle.com/pls/certview/sharebadge?id=299AE816A15E1BCDF0780B79C91F6146D87E081AA6D705FEC584EA0AB954D96A](CERTIFICATION_LINK_4)
 
 ## Skills
 
@@ -45,4 +45,4 @@ New Era University
 ## Contact Me
 
 - **LinkedIn:** [My LinkedIn Profile](LINKEDIN_PROFILE_LINK)
-- **Email:** YOUR_PERSONAL_EMAIL
+- **Email:** Shanbryan24@gmail.com
