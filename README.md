@@ -1,7 +1,6 @@
 # Shan-Gunayan
 My Personal GitHub Profile
 
-
 # Hi! I'm Shan Gunayan 👋
 
 ### BS Information Technology Student | New Era University
