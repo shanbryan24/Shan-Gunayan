@@ -1,4 +1,4 @@
-# Shan-Gunayan
+# shanbryan24
 My Personal GitHub Profile
 
 # Hi! I'm Shan Gunayan 👋
@@ -19,10 +19,11 @@ New Era University
 
 ## Certifications
 
-- [https://courses.cognitiveclass.ai/certificates/5d1ed747baf2430eb291cf527474c591](CERTIFICATION_LINK_1)
-- [https://catalog-education.oracle.com/ords/certview/sharebadge?id=53FBBB7156F94380F6D9AFD2B7F6D88615E58088F0697ADEBFF4867DF3B2B351](CERTIFICATION_LINK_2)
-- [https://catalog-education.oracle.com/ords/certview/sharebadge?id=A5E0E47789B939F5958C6F7E2F449F6436B1252A2B8B33218C8EC264957B9AA4](CERTIFICATION_LINK_3)
-- [https://catalog-education.oracle.com/pls/certview/sharebadge?id=299AE816A15E1BCDF0780B79C91F6146D87E081AA6D705FEC584EA0AB954D96A](CERTIFICATION_LINK_4)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/5d1ed747baf2430eb291cf527474c591)
+- [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=53FBBB7156F94380F6D9AFD2B7F6D88615E58088F0697ADEBFF4867DF3B2B351)
+- [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=A5E0E47789B939F5958C6F7E2F449F6436B1252A2B8B33218C8EC264957B9AA4)
+- [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=299AE816A15E1BCDF0780B79C91F6146D87E081AA6D705FEC584EA0AB954D96A)
+
 
 ## Skills
 
