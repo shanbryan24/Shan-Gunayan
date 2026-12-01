@@ -44,5 +44,5 @@ New Era University
 
 ## Contact Me
 
-- **LinkedIn:** [My LinkedIn Profile](LINKEDIN_PROFILE_LINK)
+- **LinkedIn:** [https://github.com/shanbryan24/Shan-Gunayan/blob/main/README.md](LINKEDIN_PROFILE_LINK)
 - **Email:** Shanbryan24@gmail.com
